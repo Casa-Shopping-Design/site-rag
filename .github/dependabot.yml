@@ -6,6 +6,11 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    ignore:
+      # O typescript-eslint do eslint-config-next aborta com TypeScript 7.
+      # Tirar quando ele aceitar a versao.
+      - dependency-name: typescript
+        versions: [">=7.0.0"]
     groups:
       # Next e eslint-config-next andam juntos; separados, um PR quebra o outro.
       next:
